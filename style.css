@@ -1,0 +1,121 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+#home {
+  background-color: #1785ec;
+  height: 100vh;
+  color: white;
+}
+/* لتحديد حجم الصورة  */
+nav .logo {
+  width: 50px;
+}
+.container {
+  margin: 0 7rem;
+  /* !هيك ترك مسافة من اليمن واليشار من الصفحة */
+  height: 100%;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+}
+nav ul a {
+  padding: 20px;
+  color: white;
+}
+#home .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* انا بدي الجزء الي بالنص ياخد ارتفاع 70% من الصفحة
+   */
+  height: 70%;
+}
+#home .content img {
+  width: 250px;
+  /* ! */
+  animation: animation1 1s ease-out;
+}
+#home .content .content-text h1 {
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+#home .content .content-text h1 span {
+  font-size: 70px;
+}
+#home .content .content-text p {
+  font-weight: 300;
+  margin-bottom: 30px;
+  line-height: 1.4;
+  /* طيب انا بديش اياه ياخد العرض الكامل  */
+  width: 50%;
+}
+.btn {
+  font-size: 14px;
+  background-color: white;
+  border-radius: 30px;
+  padding: 10px 15px;
+  color: black;
+  /* !معناها الوقت للانتقل من حالة الى حالة مسافة م تعمل هوفر  */
+  transition: all 0.5s;
+}
+.btn:hover {
+  background-color: transparent;
+  border: 2px solid white;
+}
+.social {
+  margin-left: 3rem;
+  animation: animation1 1.8s ease-out;
+}
+.social i {
+  color: white;
+  font-size: 25px;
+  margin: 10px 0;
+  display: flex;
+}
+.pepsi-types {
+  width: 100px;
+  /* !عملنا دسلبي بلوك عشان اخلي الصوة تاخد عرض الشاشة كله ووراها اعمل مارجن اوتو تيجي بالنص بالزبط */
+  display: block;
+  margin: auto;
+
+  animation: animation2 1s ease-out;
+}
+
+@keyframes animation1 {
+  /* معناها الصورة والايقونات الي جمبها رح تتحرك من 500بكسل من محور اكس ل 0 وال 0 هوا مواقعها الاساسي */
+  0% {
+    transform: translatex(500px);
+  }
+  100% {
+    transform: translatex(0);
+  }
+  /* !body طيب تحت بيظهرلي شريط كيف بدي الغية بعمل هيدين اوفر فلو في ال */
+}
+@keyframes animation2 {
+  0% {
+    transform: translateY(500px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
